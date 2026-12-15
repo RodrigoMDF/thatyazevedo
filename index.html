@@ -1,1 +1,211 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Thaty Azevedo Beauty Company | Duque de Caxias (prévia)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ec;--card:#fff;--tx:#17130e;--mut:#6f6659;--ln:#e5dccd;--ouro:#9a7236;--cta:#d9b878}
+@media(prefers-color-scheme:dark){:root{--bg:#0f0c09;--card:#1a150f;--tx:#f6efe2;--mut:#b3a690;--ln:#352c1e;--ouro:#d9b878}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 17px/1.55 Jost,Arial,sans-serif;overflow-x:hidden;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.08}
+h2{font-size:34px;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:18px}
+.demo{background:#ffd84d;color:#111;text-align:center;font-size:13px;padding:calc(5px + env(safe-area-inset-top)) 10px 5px}
+.hero{background:radial-gradient(circle at 50% 30%,#2e2214,#0b0805 70%);color:#f6efe2;text-align:center;padding-bottom:36px}
+canvas{width:100%;height:340px;display:block;touch-action:pan-y}
+.hero h1{font-size:clamp(34px,10vw,56px);padding:0 20px}
+.hero p{max-width:30ch;margin:10px auto 22px;color:#d8cbb3}
+.acoes{display:flex;gap:10px;justify-content:center;padding:0 16px}
+.btn{position:relative;overflow:hidden;display:inline-block;border:0;border-radius:99px;padding:15px 24px;font:700 16px Jost,sans-serif;background:var(--cta);color:#20160a;text-decoration:none;text-align:center;cursor:pointer;box-shadow:0 5px 0 #8f6f33;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .1s,box-shadow .1s}
+.btn.vazio{background:transparent;color:#f6efe2;border:1.5px solid var(--cta);box-shadow:0 5px 0 #5a4521}
+section{max-width:720px;margin:auto;padding:46px 20px 0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stats div{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:18px;color:var(--mut);font-size:14px}
+.stats b{display:block;font:800 30px "Playfair Display",serif;color:var(--ouro)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;perspective:800px}
+.card{position:relative;overflow:hidden;text-align:left;background:var(--card);border:1px solid var(--ln);border-radius:24px;padding:20px 16px;color:var(--tx);font:inherit;cursor:pointer;min-height:150px;transition:transform .2s}
+.card b{display:block;font:700 22px "Playfair Display",serif;color:var(--ouro);margin-bottom:6px}
+.card small{color:var(--mut);font-size:14px}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fotos figure{aspect-ratio:3/4;border-radius:24px;overflow:hidden;background:linear-gradient(150deg,#d9b878,#3a2a12)}
+.fotos figure:nth-child(even){margin-top:26px;margin-bottom:-26px}
+.fotos img{width:100%;height:100%;object-fit:cover}
+.curso{background:linear-gradient(150deg,#2a1f10,#0f0c09);color:#f6efe2;border-radius:30px;padding:28px 22px}
+.curso h2{color:var(--cta)}
+.curso ul{margin:12px 0 22px 20px;color:#d8cbb3}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:20px}
+.box h3{font-size:16px;margin:18px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;overflow:hidden;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);border-radius:99px;padding:10px 15px;font:500 15px Jost,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--ln);-webkit-tap-highlight-color:transparent;transition:transform .1s,box-shadow .1s}
+.chip[aria-pressed=true]{background:var(--cta);border-color:var(--cta);color:#20160a}
+#nome{width:100%;margin:20px 0 12px;padding:15px;border-radius:16px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:16px Jost,sans-serif}
+#resumo{font-size:14px;color:var(--mut);margin-bottom:12px}
+.box .btn{width:100%}
+iframe{width:100%;height:260px;border:0;border-radius:26px;margin-bottom:14px}
+a.link{color:var(--ouro);font-weight:700}
+.barra{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9;display:flex;gap:8px;max-width:520px;margin:auto;background:var(--card);border:1px solid var(--ln);border-radius:99px;padding:7px;box-shadow:0 8px 28px #0005}
+.barra .btn{flex:1}
+.aperta{transform:translateY(4px) scale(.95)!important;box-shadow:0 0 0 #0000!important;filter:brightness(.93)}
+.onda{position:absolute;border-radius:50%;background:#fff9;pointer-events:none;animation:onda .5s ease-out forwards}
+@keyframes onda{from{transform:scale(0)}to{transform:scale(1);opacity:0}}
+</style>
+</head>
+<body>
+<div class="demo">Prévia demonstrativa da RD Digital. Não é o site oficial.</div>
+<header class="hero">
+  <canvas id="letreiro" aria-label="Letreiro luminoso Thaty Azevedo Beauty Company"></canvas>
+  <h1>Resultados de alto padrão no seu olhar</h1>
+  <p>Cílios, sobrancelhas, unhas e cabelos em Duque de Caxias.</p>
+  <div class="acoes"><a class="btn" href="#agendar">Agendar</a><a class="btn vazio" href="#cursos">Cursos</a></div>
+</header>
+
+<section class="stats">
+  <div><b>5,0 ★</b>39 avaliações no Google</div>
+  <div><b>Desde 2015</b>deixando mulheres mais lindas</div>
+  <div><b>+500</b>clientes atendidos por mês</div>
+  <div><b>20 mil</b>seguidores no Instagram</div>
+</section>
+
+<section>
+  <h2>Serviços</h2><p class="sub">Toque para começar seu pedido.</p>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section>
+  <h2>O resultado</h2><p class="sub">Fotos demonstrativas.</p>
+  <div class="fotos" id="fotos"></div>
+</section>
+
+<section id="cursos">
+  <div class="curso">
+    <h2>Cursos de extensão de cílios</h2>
+    <p>Aprenda a profissão com quem forma profissionais.</p>
+    <ul><li>Turmas com a própria Thaty</li><li>Acompanhamento durante e depois do curso</li></ul>
+    <a class="btn" href="https://wa.me/5521965802581?text=Quero%20saber%20sobre%20os%20cursos" target="_blank" rel="noopener">Quero ser aluna</a>
+  </div>
+</section>
+
+<section id="agendar">
+  <h2>Agende seu horário</h2><p class="sub">Você confirma pelo WhatsApp.</p>
+  <div class="box">
+    <h3>Unidade</h3><div class="chips" id="uni"></div>
+    <h3>Serviço</h3><div class="chips" id="serv"></div>
+    <h3>Dia</h3><div class="chips" id="dias"></div>
+    <h3>Horário</h3><div class="chips" id="horas"></div>
+    <input id="nome" placeholder="Seu nome" aria-label="Seu nome">
+    <p id="resumo" aria-live="polite"></p>
+    <button class="btn" id="ok">Pedir horário no WhatsApp</button>
+  </div>
+</section>
+
+<section>
+  <h2>Onde estamos</h2>
+  <p class="sub">Rua Nossa Senhora das Graças, Praça do Galo, Parque Fluminense, Duque de Caxias.<br>Terça a sábado, das 10h às 20h.</p>
+  <iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Thaty%20Azevedo%20Company%20Parque%20Fluminense%20Duque%20de%20Caxias&output=embed"></iframe>
+  <a class="link" href="https://instagram.com/thatyazevedocompany" target="_blank" rel="noopener">@thatyazevedocompany</a>
+</section>
+
+<div class="barra">
+  <a class="btn" href="https://wa.me/5521965802581" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn" href="#agendar">Agendar</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const cats=[["Cílios","Extensão de cílios","Olhar marcante, leve e natural."],["Sobrancelhas","Design de sobrancelhas","Moldura certa para o rosto."],["Unhas","Unhas","Acabamento impecável."],["Cabelos","Cabelos","Cuidado e transformação."]];
+const servs=["Extensão de cílios","Manutenção de cílios","Design de sobrancelhas","Unhas","Cabelos"];
+const sel=new Set();let uni="Duque de Caxias",dia,hora;
+
+const agora=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));
+const aberto=d=>d.getDay()>=2&&d.getDay()<=6;
+const horas=d=>{const l=[];for(let h=10;h<20;h++)if(d.toDateString()!==agora.toDateString()||h>agora.getHours())l.push(h+":00");return l};
+const dias=[];
+for(let i=0;dias.length<6;i++){const d=new Date(agora);d.setDate(d.getDate()+i);if(aberto(d)&&horas(d).length)dias.push(d)}
+function chips(id,itens,ativo,acao){
+  $(id).replaceChildren(...itens.map(v=>{
+    const b=document.createElement("button");b.className="chip";
+    b.textContent=v instanceof Date?v.toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit"}):v;
+    b.setAttribute("aria-pressed",ativo(v));b.onclick=()=>{acao(v);tela()};return b}));
+}
+function tela(){
+  chips("uni",["Duque de Caxias","Barra"],v=>v===uni,v=>uni=v);
+  chips("serv",servs,v=>sel.has(v),v=>sel.has(v)?sel.delete(v):sel.add(v));
+  chips("dias",dias,v=>v===dia,v=>{dia=v;hora=null});
+  if(dia)chips("horas",horas(dia),v=>v===hora,v=>hora=v);else $("horas").textContent="Escolha um dia primeiro.";
+  $("resumo").textContent=uni==="Barra"?"Na Barra, os horários são confirmados no WhatsApp.":"";
+}
+$("ok").onclick=()=>{
+  if(!sel.size||!dia||!hora){$("resumo").textContent="Escolha serviço, dia e horário.";return}
+  const m=`Olá! Sou ${$("nome").value||"cliente do site"}. Quero ${[...sel].join(" + ")} na unidade ${uni}, em ${dia.toLocaleDateString("pt-BR")} às ${hora}.`;
+  window.open("https://wa.me/5521965802581?text="+encodeURIComponent(m),"_blank");
+};
+cats.forEach(([t,s,d])=>{
+  const b=document.createElement("button");b.className="card";b.innerHTML=`<b>${t}</b><small>${d}</small>`;
+  b.onclick=()=>{sel.add(s);tela();$("agendar").scrollIntoView()};
+  b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*12}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*12}deg)`};
+  b.onpointerleave=()=>b.style.transform="";
+  $("cards").append(b);
+});
+[5128233,5128268,939836,7446924].forEach((id,i)=>{
+  const f=document.createElement("figure"),img=new Image();img.alt="Foto demonstrativa";
+  img.onerror=()=>{img.onerror=()=>img.remove();img.src=`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=600`};
+  img.src=`foto${i+1}.jpg`;f.append(img);$("fotos").append(f);
+});
+tela();
+
+const alvo=".btn,.chip,.card";
+addEventListener("pointerdown",e=>{
+  const b=e.target.closest(alvo);if(!b)return;
+  b.classList.add("aperta");
+  const r=b.getBoundingClientRect(),t=Math.max(r.width,r.height)*2,o=document.createElement("span");
+  o.className="onda";o.style.cssText=`width:${t}px;height:${t}px;left:${e.clientX-r.left-t/2}px;top:${e.clientY-r.top-t/2}px`;
+  b.append(o);setTimeout(()=>o.remove(),500);
+});
+const soltar=()=>document.querySelectorAll(".aperta").forEach(b=>b.classList.remove("aperta"));
+addEventListener("pointerup",soltar);addEventListener("pointercancel",soltar);
+addEventListener("click",e=>{if(e.target.closest(alvo))navigator.vibrate?.(15)},true);
+
+if(window.THREE)document.fonts.ready.then(()=>{try{
+  const c=$("letreiro"),r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true});
+  const cena=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.z=9;
+  const tela2=document.createElement("canvas");tela2.width=tela2.height=1024;
+  const x=tela2.getContext("2d"),g=x.createRadialGradient(512,512,40,512,512,512);
+  g.addColorStop(0,"#fffaf0");g.addColorStop(1,"#efe2c8");x.fillStyle=g;x.fillRect(0,0,1024,1024);
+  x.fillStyle="#17130e";x.textAlign="center";x.save();x.translate(512,520);x.scale(.62,1);
+  x.font="800 190px 'Playfair Display',serif";x.fillText("THATY",0,-20);x.fillText("AZEVEDO",0,170);x.restore();
+  x.font="500 40px Jost,sans-serif";x.letterSpacing="10px";x.fillText("BEAUTY COMPANY",512,800);
+  const grupo=new THREE.Group();cena.add(grupo);
+  grupo.add(new THREE.Mesh(new THREE.CircleGeometry(2.4,72),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(tela2)})));
+  const aro=new THREE.Mesh(new THREE.RingGeometry(2.4,2.52,72),new THREE.MeshBasicMaterial({color:0xf2cf8a}));aro.position.z=.01;grupo.add(aro);
+  const h=document.createElement("canvas");h.width=h.height=256;const hx=h.getContext("2d"),hg=hx.createRadialGradient(128,128,60,128,128,128);
+  hg.addColorStop(0,"rgba(255,214,140,.75)");hg.addColorStop(1,"rgba(255,214,140,0)");hx.fillStyle=hg;hx.fillRect(0,0,256,256);
+  const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(h),blending:THREE.AdditiveBlending,depthWrite:false}));
+  halo.scale.set(8.4,8.4,1);halo.position.z=-.1;grupo.add(halo);
+  const N=140,pos=new Float32Array(N*3);
+  for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*9;pos[i*3+1]=(Math.random()-.5)*7;pos[i*3+2]=Math.random()*3-1}
+  const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+  cena.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xf2cf8a,size:.07,transparent:true,opacity:.8})));
+  let mx=0,my=0;
+  c.onpointermove=e=>{const b=c.getBoundingClientRect();mx=(e.clientX-b.left)/b.width-.5;my=(e.clientY-b.top)/b.height-.5};
+  const medir=()=>{r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(c.clientWidth,c.clientHeight,false);cam.aspect=c.clientWidth/c.clientHeight;cam.updateProjectionMatrix()};
+  addEventListener("resize",medir);medir();
+  const parado=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  (function anima(t=0){
+    t/=1000;grupo.rotation.y+=((mx*.9+Math.sin(t*.6)*.12)-grupo.rotation.y)*.06;
+    grupo.rotation.x+=((my*.6)-grupo.rotation.x)*.06;
+    const p=pg.attributes.position;for(let i=0;i<N;i++){let y=p.getY(i)+.006;if(y>3.5)y=-3.5;p.setY(i,y)}p.needsUpdate=true;
+    halo.material.opacity=.85+Math.sin(t*2)*.15;
+    r.render(cena,cam);if(!parado)requestAnimationFrame(anima);
+  })();
+}catch(e){}});
+</script>
+</body>
+</html>
